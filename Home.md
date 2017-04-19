@@ -1,4 +1,3 @@
-Welcome to the home_study wiki!
 # 프로젝트
 ## 커밋
 ### 커밋 시기
